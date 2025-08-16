@@ -1,0 +1,5 @@
+{
+  "name": "React Themed Input Component",
+  "description": "A showcase for a reusable, themed, and highly customizable input field component built with React, TypeScript, and Tailwind CSS. It demonstrates various states, sizes, variants, and features like password visibility toggle and clear buttons, all adaptable to light and dark themes.",
+  "requestFramePermissions": []
+}

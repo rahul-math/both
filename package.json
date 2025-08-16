@@ -1,0 +1,36 @@
+{
+  "name": "react-themed-input-component",
+  "version": "1.0.0",
+  "description": "A showcase for a reusable, themed input component.",
+  "main": "index.js",
+  "scripts": {
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@chromatic-com/storybook": "^1.6.1",
+    "@storybook/addon-essentials": "^8.2.4",
+    "@storybook/addon-interactions": "^8.2.4",
+    "@storybook/addon-links": "^8.2.4",
+    "@storybook/addon-onboarding": "^8.2.4",
+    "@storybook/blocks": "^8.2.4",
+    "@storybook/react": "^8.2.4",
+    "@storybook/react-vite": "^8.2.4",
+    "@storybook/test": "^8.2.4",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.39",
+    "prop-types": "^15.8.1",
+    "storybook": "^8.2.4",
+    "tailwindcss": "^3.4.4",
+    "typescript": "^5.5.3"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
