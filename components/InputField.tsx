@@ -16,6 +16,7 @@ const sizeClasses: Record<string, string> = {
   sm: 'px-2 py-1 text-sm rounded-md',
   md: 'px-3 py-2 text-base rounded-lg',
   lg: 'px-4 py-3 text-lg rounded-lg',
+  xl: 'px-5 py-4 text-xl rounded-xl',
 };
 
 export const InputField: React.FC<InputFieldProps> = ({
