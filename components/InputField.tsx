@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 import { type InputFieldProps } from '../types';
 import { EyeIcon } from './icons/EyeIcon';
@@ -51,7 +50,7 @@ export const InputField: React.FC<InputFieldProps> = ({
   `;
 
   const hasIconRight = isLoading || (showClearButton && value) || type === 'password';
-  const iconPadding = hasIconRight ? (size === 'sm' ? 'pr-8' : 'pr-10') : '';
+  const iconPadding = hasIconRight ? (size === 'sm' ? 'pr-8' : size === 'xl' ? 'pr-12' : 'pr-10') : '';
 
   return (
     <div className="w-full">
